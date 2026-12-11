@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    float b;
+    double c;
+    int sum;
+    printf("enter a first number: ");
+    scanf("%d",&a);
+    printf("enter a second number: ");
+    scanf("%f",&b);
+    printf("enter a third number: ");
+    scanf("%lf",&c);
+    sum=a+b+c;
+    printf("Add three values = %d",sum);
+    return 0;
+}
