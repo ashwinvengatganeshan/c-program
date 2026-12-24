@@ -1,0 +1,29 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    int b = 10;
+
+    printf("Initial value a = %d\n", a);
+    printf("Initial value b = %d\n", b);
+
+    // Pre Increment
+    printf("Pre Increment = %d\n", ++a);
+
+    // Post Increment
+    printf("Post Increment = %d\n", a++);
+
+    printf("After Post Increment = %d\n", a);
+
+    // Pre Decrement
+    printf("Pre Decrement = %d\n", --b);
+
+    // Post Decrement
+    printf("Post Decrement = %d\n", b--);
+
+    printf("After Post Decrement = %d\n", b);
+
+    return 0;
+}
