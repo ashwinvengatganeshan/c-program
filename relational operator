@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    int b;
+    printf("enter two numbers: ");
+    scanf("%d%d",&a,&b);
+    printf("greaterthan=%d\n",a>b);
+    printf("lessthan=%d\n",a<b);
+    printf("greaterthan equalto=%d\n",a>=b);
+    printf("lessthan equalto=%d\n",a<=b);
+    printf("equal to=%d\n",a==b);
+    printf("not equalto=%d\n",a!=b);
+    return 0;
+}
