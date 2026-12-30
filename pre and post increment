@@ -1,0 +1,22 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    printf("enter the numbers: ");
+    scanf("%d",&a);
+   if(++a)
+   {
+       printf("pre increment=%d\n",++a);
+   }
+    else if(a++)
+    {
+        printf("post increment=%d\n",++a);
+    }
+    else {
+        {
+            printf("invalid");
+        }
+    }
+    
+    return 0;
+}
